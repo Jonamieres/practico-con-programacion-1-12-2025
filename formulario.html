@@ -1,0 +1,45 @@
+<section id="formulario-contacto" style="max-width: 600px; margin: 40px auto; padding: 20px; background: #f7e8dd; border-radius: 10px; font-family: Arial;">
+    <h2 style="color: #8c5b4a; text-align: center;">Hacer un Pedido o Consulta</h2>
+    <p style="text-align: center; color: #5a3e36;">
+        Completá este formulario y me contactaré con vos a la brevedad.
+    </p>
+
+    <form action="#" method="POST" style="display: flex; flex-direction: column; gap: 15px;">
+        
+        <label style="color: #5a3e36;">Nombre completo:
+            <input type="text" name="nombre" required
+                style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #c9a28b;">
+        </label>
+
+        <label style="color: #5a3e36;">Email:
+            <input type="email" name="email" required
+                style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #c9a28b;">
+        </label>
+
+        <label style="color: #5a3e36;">Teléfono:
+            <input type="tel" name="telefono"
+                style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #c9a28b;">
+        </label>
+
+        <label style="color: #5a3e36;">Tipo de producto:
+            <select name="producto" style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #c9a28b;">
+                <option value="manteles">Manteles</option>
+                <option value="individuales">Individuales</option>
+                <option value="caminos">Caminos de mesa</option>
+                <option value="mantas-playeras">Mantas playeras</option>
+                <option value="set-matero">Set matero</option>
+                <option value="otro">Otro (personalizado)</option>
+            </select>
+        </label>
+
+        <label style="color: #5a3e36;">Mensaje o descripción del pedido:
+            <textarea name="mensaje" rows="5" required
+                style="width: 100%; padding: 10px; border-radius: 6px; border: 1px solid #c9a28b;"></textarea>
+        </label>
+
+        <button type="submit"
+            style="padding: 12px; background: #e8c7a8; color: #5a3e36; border: none; cursor: pointer; font-weight: bold; border-radius: 6px;">
+            Enviar
+        </button>
+    </form>
+</section>
